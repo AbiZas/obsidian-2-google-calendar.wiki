@@ -1,1 +1,1 @@
-Welcome to the obsidian-2-google-calendar wiki!
+Personal page so that I can connect obsidian to my google calendar. 
