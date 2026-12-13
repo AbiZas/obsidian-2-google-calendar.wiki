@@ -1,0 +1,1 @@
+This is a personal, single-user application used solely to sync tasks and events between my local Obsidian vault and my Google Calendar. No user data is collected, stored on external servers, or shared with third parties.
